@@ -1,0 +1,32 @@
+DECAGON PROJECT LOG (Sydney time)
+
+21 DEC 2026
+22:23  Chose 35 mm dishes over 6-well plates.
+22:25  Chose a drawer incubator with a robot picking dishes.
+22:33  Drawers have no motors or sensors.
+22:46  Capacity: 180 dishes (36 drawers x 5).
+22:49  Wrote one-page drawer spec.
+22:50  Rough parts cost: US$5k to 30k per machine.
+23:08  Created the repo.
+23:27  Saved company name options.
+23:34  Pushed to GitHub.
+
+22 DEC 2026
+21:10  Chose pinch gripper over scoop.
+21:17  CAD dish size: 40.3 mm (Falcon outer diameter).
+21:19  Drawer acceleration will be limited.
+21:24  Capacity now 216 dishes (36 drawers x 6, one behind another).
+21:27  Gripper closes diagonally.
+21:30  One rear robot moves drawers with a tape-measure-style tape.
+21:33  Tape hooks into an open-bottomed sleeve on each drawer.
+21:33  Scheduled 6 Sydney lab emails for 12 to 14 Jan.
+21:59  Fusion installed. Started parametric drawer sketch.
+22:18  Added 3 mm walls. Drawer width 47.3 mm.
+22:31  Patterned 5 pockets. Drawer length 220.5 mm.
+22:32  Next: 3D tray.
+
+OPEN
+- Keeping the lid on when a dish is lifted.
+- Finger space in the pockets.
+- CAD has 5 pockets, plan is 6.
+- Spec still shows the old 180-dish layout.
