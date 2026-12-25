@@ -25,8 +25,24 @@ DECAGON PROJECT LOG (Sydney time)
 22:31  Patterned 5 pockets. Drawer length 220.5 mm.
 22:32  Next: 3D tray.
 
+23 DEC 2026
+15:24  Narrowed first version to an incubator that makes dishes easier to manage.
+15:26  Its edge: automated imaging and a record for every dish.
+
+25 DEC 2026
+00:36  Built a list of 60 iPSC and automation contacts.
+20:25  Explored a medical image data company. Found existing iPSC models and datasets.
+20:37  Build criteria: relevant in 10 years, 10x better, people will pay.
+20:38  Added passaging to the plan. Incubator and feeder alone isn't 10x.
+20:40  Researched how existing machines passage iPSCs.
+20:43  Considered a carousel layout, kept the drawer grid.
+21:00  3D drawer tray done: 2 mm floor, 6 mm deep pockets.
+21:01  Started diagonal finger slots (8 mm wide, 6 mm past the dish).
+21:57  42 outreach emails scheduled for 19 to 29 Jan.
+
 OPEN
+- Finish the finger slots.
 - Keeping the lid on when a dish is lifted.
-- Finger space in the pockets.
+- Designing the passaging station.
 - CAD has 5 pockets, plan is 6.
 - Spec still shows the old 180-dish layout.
